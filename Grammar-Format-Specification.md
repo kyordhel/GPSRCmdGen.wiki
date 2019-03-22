@@ -142,23 +142,32 @@ performed as follows (wildcards not shown can not be obfuscated):
 ## Referencing
 
 ### Pronouns
-Wildcards can be referenced with the ```{pron}``` construct.
-By default, the ```{pron}``` construct refers to the last
-wildcard found in the following order:
 
-  - ```{name}```   wildcards
-  - ```{object}``` wildcards
+Wildcards can be referenced with the `{pron}` construct.
+
+By default, the `{pron}` construct refers to the last wilcard found
+in the following order:
+  - `{name}`   wildcards
+  - `{object}` wildcards
   - last wildcard found
 
-By default the ```{pron}``` construct is replaced with a Personal
-Pronoun (OBJECTIVE CASE), namely: *him*, *her*, *it*. Subjective cases
-of the personal pronoun (*he*, *she*, *it*) are also supported by setting
-the type of the ```{pron}``` construct to the ```sub``` value. Namely:
+By default the {pron} construct is replaced with a Personal Pronoun (OBJECTIVE CASE), namely: him, her, it. Subjective cases of the personal pronoun (he, she, it) are also supported by setting the type of the `{pron}` construct to the `sub` value. Namely:
 
-    {pron}      Reference with pronoun, objective case.
-    {pron obj}  Reference with pronoun, objective case (explicit).
-    {pron sub}  Reference with pronoun, subjective case.
+```
+{pron}      Reference with pronoun, objective case.
+{pron obj}  Reference with pronoun, objective case (explicit).
+{pron sub}  Reference with pronoun, subjective case.
+```
 
+Likewise, possessive pronouns can be specified in both cases, absolute (mine, yours, theirs) and adjective (my, your, their) which is default. Shortcuts are defined for convenience as shown below:
+
+```
+{pron pos}      Reference with possessive pronoun, adjective case.
+{pron pab}      Reference with possessive pronoun, absolute case.
+{pron paj}      Reference with possessive pronoun, adjective case.
+{pron posabs}   Reference with possessive pronoun, absolute case.
+{pron posadj}   Reference with possessive pronoun, adjective case.
+```
 
 
 ## Comments
